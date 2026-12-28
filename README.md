@@ -17,11 +17,9 @@
 
 Делаю приложения и модификации для Android и Android TV. Люблю удобные интерфейсы, нестандартные идеи и проекты, которыми хочется пользоваться каждый день. Кира — мой виртуальный компаньон и вдохновение для оформления этого профиля.
 
-### ✦ Избранные проекты
+### ✦ AnixQ · главный проект
 
-<a href="https://github.com/qmurzik/Kira"><picture><source media="(prefers-color-scheme: light)" srcset="./card-kira-light.svg"><img src="./card-kira-dark.svg" alt="Kira — виртуальный персонаж" width="100%"></picture></a>
-<a href="https://github.com/qmurzik/Kira-Companion"><picture><source media="(prefers-color-scheme: light)" srcset="./card-kira-companion-light.svg"><img src="./card-kira-companion-dark.svg" alt="Kira Companion — Android" width="100%"></picture></a>
-<a href="https://github.com/qmurzik/AnixQ"><picture><source media="(prefers-color-scheme: light)" srcset="./card-anixq-light.svg"><img src="./card-anixq-dark.svg" alt="AnixQ — Android, TV, Windows" width="100%"></picture></a>
+<a href="https://github.com/qmurzik/AnixQ"><picture><source media="(prefers-color-scheme: light)" srcset="./card-anixq-light.svg"><img src="./card-anixq-dark.svg" alt="AnixQ — Android, TV, iOS, Windows" width="100%"></picture></a>
 
 ### ✦ Последние релизы
 
@@ -29,15 +27,16 @@
 - **[AnixQ TV 1.0.144](https://github.com/qmurzik/AnixQ/releases/tag/tv-v1.0.144)** · 2026-12-26
 - **[AnixQ для Android 1.0.138](https://github.com/qmurzik/AnixQ/releases/tag/android-v1.0.138)** · 2026-12-26
 - **[AnixQ для Windows 1.1.12](https://github.com/qmurzik/AnixQ/releases/tag/windows-qt-v1.1.12)** · 2026-12-16
+- **[AnixQ 1.0.96](https://github.com/qmurzik/AnixQ/releases/tag/v1.0.96)** · 2026-11-18
 <!-- releases:end -->
 
-[Все релизы AnixQ](https://github.com/qmurzik/AnixQ/releases)
+[Скачать AnixQ](https://qmurzik.github.io/AnixQ/) · [Все релизы](https://github.com/qmurzik/AnixQ/releases) · [Сообщить об ошибке](https://github.com/qmurzik/AnixQ/issues)
 
 ### ✦ Разработка в цифрах
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./activity-light.svg"><img src="./activity-dark.svg" alt="Статистика публичных проектов" width="100%"></picture>
 
-<sub>Счётчики рассчитаны по публичным данным GitHub на момент последнего обновления. *Релизы трёх избранных проектов.</sub>
+<sub>Данные AnixQ автоматически обновляются ежедневно через GitHub Actions.</sub>
 
 `Android` · `Android TV` · `Kotlin` · `GDScript` · `JavaScript` · `UI/UX`
 

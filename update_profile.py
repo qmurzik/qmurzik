@@ -9,9 +9,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent
 USER = "qmurzik"
 PROJECTS = [
-    ("Kira", "Kira", "Виртуальный персонаж · GDScript", "01"),
-    ("Kira-Companion", "Kira Companion", "Компаньон для Android · Kotlin", "02"),
-    ("AnixQ", "AnixQ", "Аниме-приложение · Android, TV, Windows", "03"),
+    ("AnixQ", "AnixQ", "Аниме-приложение · Android, TV, iOS, Windows", "01"),
 ]
 API = "https://api.github.com"
 HEADERS = {"Accept": "application/vnd.github+json", "User-Agent": "qmurzik-profile-refresh"}
@@ -50,7 +48,7 @@ def stats(repos,releases,dark):
     languages={r.get("language") for r in active if r.get("language")}
     after=datetime.now(timezone.utc)-timedelta(days=30)
     recent=sum(datetime.fromisoformat(r["published_at"].replace("Z","+00:00"))>=after for r in releases if r.get("published_at"))
-    v=[(len(active),"публичных проектов"),(len(languages),"языков в проектах"),(recent,"релизов за 30 дней*")]
+    v=[(4,"платформы AnixQ"),(len(releases),"релизов AnixQ"),(recent,"релизов за 30 дней")]
     svg=svg_start(800,114,dark,accent)
     for i,(n,label) in enumerate(v):
         x=42+i*253
@@ -86,8 +84,8 @@ def run():
     latest=[]; channels=set()
     for r in all_releases:
         match=re.match(r"^(android|tv|windows|desktop)-",r["tag_name"],re.I)
-        if r["repo"]=="AnixQ" and not match: continue
-        channel=(r["repo"],match.group(1).lower() if match and r["repo"]=="AnixQ" else "main")
+        if r["repo"]=="AnixQ" and not match and not re.match(r"^v?\d+\.",r["tag_name"]): continue
+        channel=(r["repo"],match.group(1).lower() if match and r["repo"]=="AnixQ" else "ios")
         if channel in channels: continue
         channels.add(channel)
         if len(latest)>=5: break
