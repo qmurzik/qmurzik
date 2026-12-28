@@ -24,8 +24,8 @@
 ### ✦ Последние релизы
 
 <!-- releases:start -->
-- **[AnixQ TV 1.0.144](https://github.com/qmurzik/AnixQ/releases/tag/tv-v1.0.144)** · 2026-12-26
-- **[AnixQ для Android 1.0.138](https://github.com/qmurzik/AnixQ/releases/tag/android-v1.0.138)** · 2026-12-26
+- **[AnixQ TV 1.0.153](https://github.com/qmurzik/AnixQ/releases/tag/tv-v1.0.153)** · 2026-12-28
+- **[AnixQ для Android 1.0.147](https://github.com/qmurzik/AnixQ/releases/tag/android-v1.0.147)** · 2026-12-28
 - **[AnixQ для Windows 1.1.12](https://github.com/qmurzik/AnixQ/releases/tag/windows-qt-v1.1.12)** · 2026-12-16
 - **[AnixQ 1.0.96](https://github.com/qmurzik/AnixQ/releases/tag/v1.0.96)** · 2026-11-18
 <!-- releases:end -->
