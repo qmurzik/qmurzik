@@ -37,7 +37,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./activity-light.svg"><img src="./activity-dark.svg" alt="Статистика публичных проектов" width="100%"></picture>
 
-<sub>Счётчики обновляются ежедневно по публичным данным GitHub. *Релизы трёх избранных проектов.</sub>
+<sub>Счётчики рассчитаны по публичным данным GitHub на момент последнего обновления. *Релизы трёх избранных проектов.</sub>
 
 `Android` · `Android TV` · `Kotlin` · `GDScript` · `JavaScript` · `UI/UX`
 
